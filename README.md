@@ -6,3 +6,5 @@ The pipeline loads the document with PyMuPDF4LLM and splits it with a semantic c
 Those chunks go to Qwen2.5 1.5B, run fully locally through Ollama, with a prompt that nudges it towards answering only from the given context, cite articles etc.
 
 Finally, the pipeline is evaluated with RAGAS on context precision, context recall, and faithfulness, to give an example of how retrieval quality and hallucination can be measured rather than assumed.
+
+This project is licensed under the CC BY-NC 4.0 License: see LICENSE for the full text.
